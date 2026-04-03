@@ -1,0 +1,20 @@
+{
+
+"produto": "Notebook Dell Inspiron i5",
+
+"inf_compra": {"dia": 17, "mes": 2, "ano": 2025},
+
+"inf_prestacoes": {"valor_produto": 3252.84, "numero_prestacoes": 12},
+
+"inf_custo_capital": {"tx_cdi_diario": {"fonte": "cdi"}, "tx_ibov": {"fonte": "ibov"}, "tx_arbitraria": {"fonte": "arbitraria"}},
+
+"tabela_regressiva_sobre_lucro": {
+        "ate_180_d": 0.225,
+        "181_360_d": 0.20,
+        "361_720_d": 0.175,
+        "acima_720_d": 0.15
+    },
+
+"custos_adiconais_aplicacao": {"valor_custo": 0}
+
+}
