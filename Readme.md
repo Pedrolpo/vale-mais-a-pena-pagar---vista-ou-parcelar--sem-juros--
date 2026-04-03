@@ -4,7 +4,7 @@ Trata-se de uma simplificação pelos seguintes motivos:
 
 - Não considera limitações no orçamento ao longo do tempo, assumindo que a renda do indivíduo é suficiente para arcar com as parcelas sem comprometer seu consumo.
 
-- Supõe que o valor a ser parcelado esteja dentro do limite de crédito disponibilizado;
+- Supõe que o valor a ser parcelado não tenha juros e esteja dentro do limite de crédito disponibilizado;
 
 - Assume que a pessoa toma decisões racionais, sem ser influenciada por fatores como sensação de “dinheiro sobrando” e preferência por consumir no presente;
 
